@@ -1,0 +1,46 @@
+# === STM32 / ARM GCC ===
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.axf
+*.crf
+*.o
+*.d
+*.su
+*.a
+*.gch
+
+# === CMake build folders ===
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# === VS Code / CLion / Eclipse / CubeIDE ===
+.vscode/*
+!.vscode/settings.json  # zostaw, jeśli chcesz współdzielić ustawienia
+.idea/
+*.launch
+.metadata/
+.cproject
+.project
+.settings/
+
+# === Debug & profiling artefacts ===
+*.dSYM/
+*.gcno
+*.gcda
+*.gprof
+
+# === Editor/OS junk ===
+*~
+*.swp
+*.swo
+*.tmp
+.DS_Store
+Thumbs.db
+
